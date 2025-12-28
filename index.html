@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Css float</title> 
+    <style> 
+    header,
+     aside, 
+     main, 
+     footer {
+        border: 2px solid black;
+     }
+    header ,
+    footer { 
+        height: 50px; 
+         clear: both;
+    }  
+    aside, main {
+        height: 400px;
+        margin: 10px 0;
+    }
+    aside { 
+        width: 20%; 
+        float: left; 
+    } 
+    main {
+        width: 70%;
+        float: right;
+    }
+        img {
+            float: right; 
+            width: 100%;   
+        } 
+    </style> 
+</head>
+<body> 
+    <header>Header</header> 
+    <aside></aside>
+    <main>
+        <img src="https://enginform.com/application/files/illustrations/articles/400x132/d3db2005fc799e2541b6ab70d3996aa3.jpg"  
+    alt=""> 
+    <p> 
+        Я часто путешествую и много пишу об этом на своей странице в Facebook. 
+        Я не photo junkie и равнодушно отношусь к Instagram, но всегда хочется привезти из поездки красивые фотографии,
+         чтобы поделиться с друзьями. Прекрасно если рядом есть спутник, он же фотограф, 
+         но если это инивидуальное путешествие, то не остается выбора, как просить людей сделать ваше фото.</p> 
+    </main>
+         <footer>
+            Copyright Float Demo 
+         </footer>
+</body>
+</html>
